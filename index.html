@@ -122,6 +122,16 @@ html,body{overflow-x:clip}
 #bot:after{position:absolute;content:"";inset:0;pointer-events:none;background:linear-gradient(transparent 61%, #05091000 65%,#0509109e 94%,#050910 100%);mask-image:radial-gradient(ellipse 50% 45% at 50% 93%,#000 33%,transparent 100%)}
 #body:after{left:46.9%;width:6.2%}
 @media(max-width:415px){nav{gap:6px}nav button{font-size:13px;padding-inline:8px;gap:4px}nav svg{width:16px}}
+body{background:#000}
+.stage:before,.stage:after,#bot:after{display:none}
+#bot{mix-blend-mode:screen;background:#000}
+#body{mix-blend-mode:screen;mask-image:linear-gradient(#000 75%,transparent 99.4%)}
+#bot:before{border-color:#76d4fd40}
+[data-pose=turn] #figure{mask-image:linear-gradient(transparent 48%,black 49%)}
+[data-pose=turn] #turn{mask-image:linear-gradient(black 48%,transparent 51.5%)}
+#hand{mix-blend-mode:screen}
+#chat{box-shadow:0 -16px 95px #47baff0d}
+@media(min-height:750px) and (max-width:500px){#bot{width:min(106%,96cqh)}}
 </style></head>
 <body>
 <main>
