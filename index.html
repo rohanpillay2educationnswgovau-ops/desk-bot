@@ -103,10 +103,25 @@ dialog input[type=checkbox]{accent-color:var(--ice);height:18px;width:18px}
 [data-pose=turn] #figure{mask-image:linear-gradient(transparent 52%,black 59%)}
 [data-pose=turn] #face .eyes{display:block;animation:follow 2.2s steps(1,end) both}
 @keyframes look{0%,93%{background-position:0 0}7%,86%{background-position:100% 0}14%,79%{background-position:0 100%}21%{background-position:100% 100%}}
-@keyframes follow{0%,93%{transform:translate(5px,-4px)}7%,86%{transform:translate(34px,-4px) scaleX(.8)}14%,79%{transform:translate(60px,-4px) scaleX(.48)}21%{transform:translate(87px,-2px) scaleX(.21)}}
+@keyframes follow{0%,93%{transform:translate(5px,-4px)}7%,86%{transform:translate(34px,-4px) scaleX(.8)}14%,79%{transform:translate(60px,-4px) scaleX(.48)}21%{transform:translate(82px,-2px) scaleX(.18)}}
 nav button{padding-inline:clamp(7px,2.3vw,16px);gap:5px}
 @media(max-width:380px){nav{gap:5px}nav button{font-size:13px;padding:0 8px;gap:3px}nav svg{width:16px}}
 @media(max-width:340px){nav svg{display:none}nav button{flex:1}}
+
+html,body{overflow-x:clip}
+.stage{overflow:clip;overflow-clip-margin:10px}
+.stage:after{z-index:-1;opacity:.68}
+.stage:before{z-index:-2;opacity:.72;mask-image:radial-gradient(ellipse 24% 27% at 50% 36%,transparent 38%,black 96%)}
+#bot{isolation:auto;overflow:clip;clip-path:inset(-5%);mix-blend-mode:normal}
+#body{mix-blend-mode:screen;isolation:isolate}
+#hand{mix-blend-mode:screen}
+#turn{transform:translateY(.6%) scale(1.016);transform-origin:top center}
+[data-pose=turn] #figure{mask-image:linear-gradient(transparent 50%,black 52%)}
+[data-pose=turn] #turn{mask-image:linear-gradient(black 49%,transparent 51%)}
+.orbit{opacity:.62;mask-image:radial-gradient(closest-side,transparent 97%,#000 97.2% 99%,transparent 99.4%);clip-path:circle(50%)}
+#bot:after{position:absolute;content:"";inset:0;pointer-events:none;background:linear-gradient(transparent 61%, #05091000 65%,#0509109e 94%,#050910 100%);mask-image:radial-gradient(ellipse 50% 45% at 50% 93%,#000 33%,transparent 100%)}
+#body:after{left:46.9%;width:6.2%}
+@media(max-width:415px){nav{gap:6px}nav button{font-size:13px;padding-inline:8px;gap:4px}nav svg{width:16px}}
 </style></head>
 <body>
 <main>
